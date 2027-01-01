@@ -1,0 +1,1 @@
+I tried the loop first but TLE because it will take so much time, then i found the we have N from 1 to N, it is sorted order and Binary search can be applied to number and then reduce the number and isBadVersion function and time complexity to LogN.
